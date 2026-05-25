@@ -254,9 +254,9 @@ result = await service.geocode(address="北京市朝阳区")
 cd backend
 
 # 创建虚拟环境
-python -m venv venv
-venv\Scripts\activate          # Windows
-# source venv/bin/activate     # Linux/macOS
+python -m venv .venv
+.venv\Scripts\activate          # Windows
+# source .venv/bin/activate     # Linux/macOS
 
 # 安装依赖
 pip install -r requirements.txt --index-url https://pypi.org/simple/
